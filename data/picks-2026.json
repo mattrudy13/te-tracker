@@ -6725,7 +6725,10 @@
      "ev": -37.1,
      "why": "6 RZ tgt · 5 TD vs 2.1 xTD · team 22.5 pts · LAR allows 1 TE TD in 11 (30th-most)",
      "takenAt": "2026-12-03T15:21:15.856Z",
-     "oddsAt": "2026-12-03T15:21:15.820Z"
+     "oddsAt": "2026-12-03T15:21:15.820Z",
+     "result": "won",
+     "scored": false,
+     "profit": null
     },
     {
      "cat": "likely",
@@ -7446,5 +7449,5 @@
   }
  },
  "updated": "2026-12-04T08:43:08.451Z",
- "graded": "2026-12-02T07:26:54.850Z"
+ "graded": "2026-12-04T12:09:17.865Z"
 }
