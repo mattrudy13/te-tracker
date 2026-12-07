@@ -7207,7 +7207,10 @@
      "openPrice": 525,
      "openBook": "BetRivers",
      "openMarketProb": 0.1695,
-     "openOddsAt": "2026-12-03T15:21:15.820Z"
+     "openOddsAt": "2026-12-03T15:21:15.820Z",
+     "result": "lost",
+     "scored": false,
+     "profit": -100
     },
     {
      "cat": "longshot",
@@ -7385,7 +7388,10 @@
      "openPrice": 2000,
      "openBook": "BetRivers",
      "openMarketProb": 0.0387,
-     "openOddsAt": "2026-12-03T15:21:15.820Z"
+     "openOddsAt": "2026-12-03T15:21:15.820Z",
+     "result": "lost",
+     "scored": false,
+     "profit": -100
     },
     {
      "cat": "first",
@@ -7438,5 +7444,5 @@
   }
  },
  "updated": "2026-12-06T08:21:05.564Z",
- "graded": "2026-12-07T05:20:26.384Z"
+ "graded": "2026-12-07T17:56:10.028Z"
 }
