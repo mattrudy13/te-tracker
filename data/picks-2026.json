@@ -6825,7 +6825,10 @@
      "openPrice": 180,
      "openBook": "FanDuel",
      "openMarketProb": 0.3636,
-     "openOddsAt": "2026-12-03T15:21:15.820Z"
+     "openOddsAt": "2026-12-03T15:21:15.820Z",
+     "result": "won",
+     "scored": true,
+     "profit": 225
     },
     {
      "cat": "likely",
@@ -6893,7 +6896,10 @@
      "ev": 13.4,
      "why": "11 RZ tgt (2 inside 5) · 3 TD vs 3.3 xTD · team 29.3 pts · DAL allows 4 TE TD in 12 (20th-most)",
      "takenAt": "2026-12-06T08:21:05.564Z",
-     "oddsAt": "2026-12-06T08:21:05.523Z"
+     "oddsAt": "2026-12-06T08:21:05.523Z",
+     "result": "won",
+     "scored": true,
+     "profit": 225
     },
     {
      "cat": "value",
@@ -6986,7 +6992,10 @@
      "openPrice": 180,
      "openBook": "FanDuel",
      "openMarketProb": 0.3636,
-     "openOddsAt": "2026-12-03T15:21:15.820Z"
+     "openOddsAt": "2026-12-03T15:21:15.820Z",
+     "result": "won",
+     "scored": true,
+     "profit": 225
     },
     {
      "cat": "due",
@@ -7438,11 +7447,14 @@
      "ev": 18.2,
      "why": "11 RZ tgt (2 inside 5) · 3 TD vs 3.3 xTD · team 29.3 pts · DAL allows 4 TE TD in 12 (20th-most)",
      "takenAt": "2026-12-06T08:21:05.564Z",
-     "oddsAt": "2026-12-06T08:21:05.523Z"
+     "oddsAt": "2026-12-06T08:21:05.523Z",
+     "result": "lost",
+     "scored": false,
+     "profit": -100
     }
    ]
   }
  },
  "updated": "2026-12-06T08:21:05.564Z",
- "graded": "2026-12-07T17:56:10.028Z"
+ "graded": "2026-12-08T21:39:37.039Z"
 }
