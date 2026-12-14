@@ -7476,7 +7476,10 @@
      "openPrice": 195,
      "openBook": "BetRivers",
      "openMarketProb": 0.3571,
-     "openOddsAt": "2026-12-10T15:21:15.694Z"
+     "openOddsAt": "2026-12-10T15:21:15.694Z",
+     "result": "lost",
+     "scored": false,
+     "profit": -100
     },
     {
      "cat": "likely",
@@ -7520,7 +7523,10 @@
      "openPrice": 370,
      "openBook": "DraftKings",
      "openMarketProb": 0.2318,
-     "openOddsAt": "2026-12-10T15:21:15.694Z"
+     "openOddsAt": "2026-12-10T15:21:15.694Z",
+     "result": "lost",
+     "scored": false,
+     "profit": -100
     },
     {
      "cat": "likely",
@@ -7586,7 +7592,10 @@
      "openPrice": 195,
      "openBook": "BetRivers",
      "openMarketProb": 0.3571,
-     "openOddsAt": "2026-12-10T15:21:15.694Z"
+     "openOddsAt": "2026-12-10T15:21:15.694Z",
+     "result": "lost",
+     "scored": false,
+     "profit": -100
     },
     {
      "cat": "value",
@@ -7626,7 +7635,10 @@
      "ev": 10.4,
      "why": "6 RZ tgt (1 inside 5) · 3 TD vs 2.7 xTD · team 20.0 pts · PHI allows 4 TE TD in 12 (22nd-most)",
      "takenAt": "2026-12-13T08:21:07.325Z",
-     "oddsAt": "2026-12-13T08:21:07.282Z"
+     "oddsAt": "2026-12-13T08:21:07.282Z",
+     "result": "lost",
+     "scored": false,
+     "profit": -100
     },
     {
      "cat": "value",
@@ -7688,7 +7700,10 @@
      "openPrice": 425,
      "openBook": "DraftKings",
      "openMarketProb": 0.2067,
-     "openOddsAt": "2026-12-10T15:21:15.694Z"
+     "openOddsAt": "2026-12-10T15:21:15.694Z",
+     "result": "lost",
+     "scored": false,
+     "profit": -100
     },
     {
      "cat": "due",
@@ -7710,7 +7725,10 @@
      "openPrice": 460,
      "openBook": "FanDuel",
      "openMarketProb": 0.1909,
-     "openOddsAt": "2026-12-10T15:21:15.694Z"
+     "openOddsAt": "2026-12-10T15:21:15.694Z",
+     "result": "won",
+     "scored": true,
+     "profit": 480
     },
     {
      "cat": "due",
@@ -7798,7 +7816,10 @@
      "openPrice": 235,
      "openBook": "DraftKings",
      "openMarketProb": 0.3182,
-     "openOddsAt": "2026-12-10T15:21:15.694Z"
+     "openOddsAt": "2026-12-10T15:21:15.694Z",
+     "result": "lost",
+     "scored": true,
+     "profit": null
     },
     {
      "cat": "value",
@@ -7817,7 +7838,10 @@
      "ev": -6.2,
      "why": "8 RZ tgt (1 inside 5) · 3 TD vs 2.4 xTD · team 25.5 pts · NO allows 6 TE TD in 12 (11th-most)",
      "takenAt": "2026-12-13T08:21:07.325Z",
-     "oddsAt": "2026-12-13T08:21:07.282Z"
+     "oddsAt": "2026-12-13T08:21:07.282Z",
+     "result": "won",
+     "scored": true,
+     "profit": 350
     },
     {
      "cat": "fade",
@@ -7836,7 +7860,10 @@
      "ev": -10.1,
      "why": "5 RZ tgt (3 inside 5) · 4 TD vs 3.1 xTD · team 19.8 pts · ATL allows 5 TE TD in 12 (19th-most)",
      "takenAt": "2026-12-13T08:21:07.325Z",
-     "oddsAt": "2026-12-13T08:21:07.282Z"
+     "oddsAt": "2026-12-13T08:21:07.282Z",
+     "result": "lost",
+     "scored": true,
+     "profit": null
     },
     {
      "cat": "longshot",
@@ -7860,7 +7887,10 @@
      "openPrice": 1000,
      "openBook": "FanDuel",
      "openMarketProb": 0.1003,
-     "openOddsAt": "2026-12-11T07:27:30.924Z"
+     "openOddsAt": "2026-12-11T07:27:30.924Z",
+     "result": "lost",
+     "scored": false,
+     "profit": -100
     },
     {
      "cat": "longshot",
@@ -7880,7 +7910,10 @@
      "ev": 38.1,
      "why": "2 RZ tgt (1 inside 5) · 1 TD vs 0.7 xTD · team 20.3 pts · DEN allows 8 TE TD in 12 (8th-most)",
      "takenAt": "2026-12-13T08:21:07.325Z",
-     "oddsAt": "2026-12-13T08:21:07.282Z"
+     "oddsAt": "2026-12-13T08:21:07.282Z",
+     "result": "lost",
+     "scored": false,
+     "profit": -100
     },
     {
      "cat": "longshot",
@@ -7924,7 +7957,10 @@
      "ev": 54.3,
      "why": "8 RZ tgt (2 inside 5) · 2 TD vs 2.8 xTD · team 24.3 pts · WSH allows 10 TE TD in 12 (3rd-most)",
      "takenAt": "2026-12-13T08:21:07.325Z",
-     "oddsAt": "2026-12-13T08:21:07.282Z"
+     "oddsAt": "2026-12-13T08:21:07.282Z",
+     "result": "lost",
+     "scored": false,
+     "profit": -100
     },
     {
      "cat": "longshot",
@@ -7948,7 +7984,10 @@
      "openPrice": 600,
      "openBook": "FanDuel",
      "openMarketProb": 0.1534,
-     "openOddsAt": "2026-12-10T15:21:15.694Z"
+     "openOddsAt": "2026-12-10T15:21:15.694Z",
+     "result": "lost",
+     "scored": false,
+     "profit": -100
     },
     {
      "cat": "longshot",
@@ -7972,7 +8011,10 @@
      "openPrice": 600,
      "openBook": "BetMGM",
      "openMarketProb": 0.1538,
-     "openOddsAt": "2026-12-11T07:27:30.924Z"
+     "openOddsAt": "2026-12-11T07:27:30.924Z",
+     "result": "lost",
+     "scored": false,
+     "profit": -100
     },
     {
      "cat": "first",
@@ -7996,7 +8038,10 @@
      "openPrice": 1800,
      "openBook": "FanDuel",
      "openMarketProb": 0.0374,
-     "openOddsAt": "2026-12-10T15:21:15.694Z"
+     "openOddsAt": "2026-12-10T15:21:15.694Z",
+     "result": "lost",
+     "scored": false,
+     "profit": -100
     },
     {
      "cat": "first",
@@ -8016,7 +8061,10 @@
      "ev": 50.7,
      "why": "9 RZ tgt (2 inside 5) · 4 TD vs 3.0 xTD · team 20.0 pts · CAR allows 5 TE TD in 12 (17th-most)",
      "takenAt": "2026-12-13T08:21:07.325Z",
-     "oddsAt": "2026-12-13T08:21:07.282Z"
+     "oddsAt": "2026-12-13T08:21:07.282Z",
+     "result": "lost",
+     "scored": false,
+     "profit": -100
     },
     {
      "cat": "first",
@@ -8040,7 +8088,10 @@
      "openPrice": 3000,
      "openBook": "BetMGM",
      "openMarketProb": 0.0249,
-     "openOddsAt": "2026-12-10T15:21:15.694Z"
+     "openOddsAt": "2026-12-10T15:21:15.694Z",
+     "result": "lost",
+     "scored": false,
+     "profit": -100
     },
     {
      "cat": "first",
@@ -8064,7 +8115,10 @@
      "openPrice": 2800,
      "openBook": "DraftKings",
      "openMarketProb": 0.0291,
-     "openOddsAt": "2026-12-10T15:21:15.694Z"
+     "openOddsAt": "2026-12-10T15:21:15.694Z",
+     "result": "lost",
+     "scored": false,
+     "profit": -100
     },
     {
      "cat": "first",
@@ -8088,7 +8142,10 @@
      "openPrice": 2500,
      "openBook": "BetMGM",
      "openMarketProb": 0.0347,
-     "openOddsAt": "2026-12-10T15:21:15.694Z"
+     "openOddsAt": "2026-12-10T15:21:15.694Z",
+     "result": "lost",
+     "scored": false,
+     "profit": -100
     },
     {
      "cat": "likely",
@@ -8445,5 +8502,5 @@
   }
  },
  "updated": "2026-12-13T23:27:55.909Z",
- "graded": "2026-12-08T21:39:37.039Z"
+ "graded": "2026-12-14T00:20:15.468Z"
 }
