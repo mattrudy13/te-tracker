@@ -8854,7 +8854,10 @@
      "ev": -27.6,
      "why": "6 RZ tgt (1 inside 5) · 0 TD vs 1.6 xTD · team 20.0 pts · SF allows 4 TE TD in 13 (26th-most)",
      "takenAt": "2026-12-17T15:21:29.229Z",
-     "oddsAt": "2026-12-17T15:21:29.186Z"
+     "oddsAt": "2026-12-17T15:21:29.186Z",
+     "result": "lost",
+     "scored": false,
+     "profit": -100
     },
     {
      "cat": "fade",
@@ -8872,7 +8875,10 @@
      "ev": -37.6,
      "why": "19 RZ tgt (4 inside 5) · 10 TD vs 6.2 xTD · team 30.5 pts · LAC allows 1 TE TD in 13 (32nd-most)",
      "takenAt": "2026-12-17T15:21:29.229Z",
-     "oddsAt": "2026-12-17T15:21:29.186Z"
+     "oddsAt": "2026-12-17T15:21:29.186Z",
+     "result": "lost",
+     "scored": true,
+     "profit": null
     },
     {
      "cat": "fade",
@@ -9026,7 +9032,10 @@
      "ev": 54.8,
      "why": "8 RZ tgt · 2 TD vs 2.2 xTD · team 20.0 pts · SF allows 4 TE TD in 13 (26th-most)",
      "takenAt": "2026-12-17T15:21:29.229Z",
-     "oddsAt": "2026-12-17T15:21:29.186Z"
+     "oddsAt": "2026-12-17T15:21:29.186Z",
+     "result": "lost",
+     "scored": false,
+     "profit": -100
     },
     {
      "cat": "longshot",
@@ -9192,5 +9201,5 @@
   }
  },
  "updated": "2026-12-17T15:21:29.229Z",
- "graded": "2026-12-15T15:10:41.117Z"
+ "graded": "2026-12-18T08:59:38.068Z"
 }
