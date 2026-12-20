@@ -8602,7 +8602,10 @@
      "ev": -12.1,
      "why": "11 RZ tgt (2 inside 5) · 5 TD vs 3.4 xTD · team 25.0 pts · PHI allows 4 TE TD in 13 (22nd-most)",
      "takenAt": "2026-12-17T15:21:29.229Z",
-     "oddsAt": "2026-12-17T15:21:29.186Z"
+     "oddsAt": "2026-12-17T15:21:29.186Z",
+     "result": "lost",
+     "scored": false,
+     "profit": -100
     },
     {
      "cat": "due",
@@ -8663,7 +8666,10 @@
      "ev": -21.4,
      "why": "9 RZ tgt · 3 TD vs 2.5 xTD · team 29.8 pts · CHI allows 4 TE TD in 13 (24th-most)",
      "takenAt": "2026-12-17T15:21:29.229Z",
-     "oddsAt": "2026-12-17T15:21:29.186Z"
+     "oddsAt": "2026-12-17T15:21:29.186Z",
+     "result": "won",
+     "scored": false,
+     "profit": null
     },
     {
      "cat": "longshot",
@@ -9352,5 +9358,5 @@
   }
  },
  "updated": "2026-12-20T08:21:10.315Z",
- "graded": "2026-12-18T08:59:38.068Z"
+ "graded": "2026-12-20T08:54:17.582Z"
 }
