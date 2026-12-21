@@ -8714,7 +8714,10 @@
      "openPrice": 175,
      "openBook": "BetMGM",
      "openMarketProb": 0.3774,
-     "openOddsAt": "2026-12-17T15:21:29.186Z"
+     "openOddsAt": "2026-12-17T15:21:29.186Z",
+     "result": "won",
+     "scored": true,
+     "profit": 180
     },
     {
      "cat": "likely",
@@ -8761,7 +8764,10 @@
      "openPrice": 140,
      "openBook": "BetMGM",
      "openMarketProb": 0.4255,
-     "openOddsAt": "2026-12-17T15:21:29.186Z"
+     "openOddsAt": "2026-12-17T15:21:29.186Z",
+     "result": "lost",
+     "scored": false,
+     "profit": -100
     },
     {
      "cat": "likely",
@@ -8783,7 +8789,10 @@
      "openPrice": 160,
      "openBook": "DraftKings",
      "openMarketProb": 0.4041,
-     "openOddsAt": "2026-12-17T15:21:29.186Z"
+     "openOddsAt": "2026-12-17T15:21:29.186Z",
+     "result": "lost",
+     "scored": false,
+     "profit": -100
     },
     {
      "cat": "likely",
@@ -8880,7 +8889,10 @@
      "openPrice": 175,
      "openBook": "BetMGM",
      "openMarketProb": 0.3774,
-     "openOddsAt": "2026-12-17T15:21:29.186Z"
+     "openOddsAt": "2026-12-17T15:21:29.186Z",
+     "result": "won",
+     "scored": true,
+     "profit": 180
     },
     {
      "cat": "value",
@@ -9019,7 +9031,10 @@
      "ev": -18.4,
      "why": "9 RZ tgt (1 inside 5) · 1 TD vs 2.6 xTD · team 27.5 pts · DAL allows 6 TE TD in 13 (13th-most)",
      "takenAt": "2026-12-20T08:21:10.315Z",
-     "oddsAt": "2026-12-20T08:21:10.266Z"
+     "oddsAt": "2026-12-20T08:21:10.266Z",
+     "result": "lost",
+     "scored": false,
+     "profit": -100
     },
     {
      "cat": "due",
@@ -9124,7 +9139,10 @@
      "ev": -20.1,
      "why": "6 RZ tgt (2 inside 5) · 2 TD vs 2.8 xTD · team 27.5 pts · DAL allows 6 TE TD in 13 (13th-most)",
      "takenAt": "2026-12-20T08:21:10.315Z",
-     "oddsAt": "2026-12-20T08:21:10.266Z"
+     "oddsAt": "2026-12-20T08:21:10.266Z",
+     "result": "won",
+     "scored": false,
+     "profit": null
     },
     {
      "cat": "fade",
@@ -9217,7 +9235,10 @@
      "ev": 67,
      "why": "2 RZ tgt (1 inside 5) · 1 TD vs 0.8 xTD · team 24.0 pts · ARI allows 12 TE TD in 13 (1st-most)",
      "takenAt": "2026-12-20T08:21:10.315Z",
-     "oddsAt": "2026-12-20T08:21:10.266Z"
+     "oddsAt": "2026-12-20T08:21:10.266Z",
+     "result": "lost",
+     "scored": false,
+     "profit": -100
     },
     {
      "cat": "longshot",
@@ -9372,7 +9393,10 @@
      "openPrice": 2200,
      "openBook": "FanDuel",
      "openMarketProb": 0.0389,
-     "openOddsAt": "2026-12-17T15:21:29.186Z"
+     "openOddsAt": "2026-12-17T15:21:29.186Z",
+     "result": "lost",
+     "scored": false,
+     "profit": -100
     },
     {
      "cat": "first",
@@ -9392,7 +9416,10 @@
      "ev": 31.5,
      "why": "13 RZ tgt (3 inside 5) · 4 TD vs 4.3 xTD · team 24.5 pts · DET allows 11 TE TD in 13 (2nd-most)",
      "takenAt": "2026-12-20T08:21:10.315Z",
-     "oddsAt": "2026-12-20T08:21:10.266Z"
+     "oddsAt": "2026-12-20T08:21:10.266Z",
+     "result": "lost",
+     "scored": false,
+     "profit": -100
     },
     {
      "cat": "first",
@@ -9421,5 +9448,5 @@
   }
  },
  "updated": "2026-12-20T08:21:10.315Z",
- "graded": "2026-12-21T00:02:59.810Z"
+ "graded": "2026-12-21T09:55:24.882Z"
 }
