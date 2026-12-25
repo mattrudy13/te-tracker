@@ -9909,7 +9909,10 @@
      "ev": 71.2,
      "why": "3 RZ tgt (1 inside 5) · 0 TD vs 1.0 xTD · team 14.5 pts · HOU allows 3 TE TD in 14 (28th-most)",
      "takenAt": "2026-12-24T15:21:11.900Z",
-     "oddsAt": "2026-12-24T15:21:11.854Z"
+     "oddsAt": "2026-12-24T15:21:11.854Z",
+     "result": "lost",
+     "scored": false,
+     "profit": -100
     },
     {
      "cat": "longshot",
@@ -10055,5 +10058,5 @@
   }
  },
  "updated": "2026-12-24T15:21:11.900Z",
- "graded": "2026-12-22T17:20:19.684Z"
+ "graded": "2026-12-25T09:42:08.789Z"
 }
