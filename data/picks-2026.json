@@ -9467,7 +9467,10 @@
      "ev": 20.4,
      "why": "14 RZ tgt (4 inside 5) · 5 TD vs 4.9 xTD · team 24.8 pts · WSH allows 11 TE TD in 14 (3rd-most)",
      "takenAt": "2026-12-24T15:21:11.900Z",
-     "oddsAt": "2026-12-24T15:21:11.854Z"
+     "oddsAt": "2026-12-24T15:21:11.854Z",
+     "result": "lost",
+     "scored": false,
+     "profit": -100
     },
     {
      "cat": "value",
@@ -9485,7 +9488,10 @@
      "ev": 20.4,
      "why": "14 RZ tgt (4 inside 5) · 5 TD vs 4.9 xTD · team 24.8 pts · WSH allows 11 TE TD in 14 (3rd-most)",
      "takenAt": "2026-12-24T15:21:11.900Z",
-     "oddsAt": "2026-12-24T15:21:11.854Z"
+     "oddsAt": "2026-12-24T15:21:11.854Z",
+     "result": "lost",
+     "scored": false,
+     "profit": -100
     },
     {
      "cat": "value",
@@ -9612,7 +9618,10 @@
      "ev": 19.1,
      "why": "14 RZ tgt (4 inside 5) · 5 TD vs 4.9 xTD · team 24.8 pts · WSH allows 11 TE TD in 14 (3rd-most)",
      "takenAt": "2026-12-24T15:21:11.900Z",
-     "oddsAt": "2026-12-24T15:21:11.854Z"
+     "oddsAt": "2026-12-24T15:21:11.854Z",
+     "result": "lost",
+     "scored": false,
+     "profit": -100
     },
     {
      "cat": "likely",
@@ -10309,5 +10318,5 @@
   }
  },
  "updated": "2026-12-27T08:21:24.505Z",
- "graded": "2026-12-27T03:34:08.686Z"
+ "graded": "2026-12-27T12:23:18.932Z"
 }
