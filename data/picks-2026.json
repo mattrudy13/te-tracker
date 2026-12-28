@@ -9665,7 +9665,10 @@
      "openPrice": 100,
      "openBook": "BetMGM",
      "openMarketProb": 0.5,
-     "openOddsAt": "2026-12-24T15:21:11.854Z"
+     "openOddsAt": "2026-12-24T15:21:11.854Z",
+     "result": "lost",
+     "scored": false,
+     "profit": -100
     },
     {
      "cat": "likely",
@@ -9712,7 +9715,10 @@
      "openPrice": 135,
      "openBook": "BetRivers",
      "openMarketProb": 0.4396,
-     "openOddsAt": "2026-12-24T15:21:11.854Z"
+     "openOddsAt": "2026-12-24T15:21:11.854Z",
+     "result": "lost",
+     "scored": false,
+     "profit": -100
     },
     {
      "cat": "likely",
@@ -9940,7 +9946,10 @@
      "ev": -20.6,
      "why": "8 RZ tgt (1 inside 5) · 1 TD vs 2.6 xTD · team 24.3 pts · LV allows 10 TE TD in 14 (4th-most)",
      "takenAt": "2026-12-27T08:21:24.505Z",
-     "oddsAt": "2026-12-27T08:21:24.464Z"
+     "oddsAt": "2026-12-27T08:21:24.464Z",
+     "result": "lost",
+     "scored": false,
+     "profit": -100
     },
     {
      "cat": "fade",
@@ -9984,7 +9993,10 @@
      "openPrice": 205,
      "openBook": "DraftKings",
      "openMarketProb": 0.3519,
-     "openOddsAt": "2026-12-24T15:21:11.854Z"
+     "openOddsAt": "2026-12-24T15:21:11.854Z",
+     "result": "won",
+     "scored": false,
+     "profit": null
     },
     {
      "cat": "fade",
@@ -10028,7 +10040,10 @@
      "ev": -1.8,
      "why": "20 RZ tgt (4 inside 5) · 11 TD vs 6.5 xTD · team 24.8 pts · KC allows 8 TE TD in 14 (11th-most)",
      "takenAt": "2026-12-27T08:21:24.505Z",
-     "oddsAt": "2026-12-27T08:21:24.464Z"
+     "oddsAt": "2026-12-27T08:21:24.464Z",
+     "result": "lost",
+     "scored": false,
+     "profit": -100
     },
     {
      "cat": "fade",
@@ -10069,7 +10084,10 @@
      "ev": -11.9,
      "why": "12 RZ tgt (3 inside 5) · 6 TD vs 4.5 xTD · team 27.3 pts · TEN allows 7 TE TD in 14 (13th-most)",
      "takenAt": "2026-12-27T08:21:24.505Z",
-     "oddsAt": "2026-12-27T08:21:24.464Z"
+     "oddsAt": "2026-12-27T08:21:24.464Z",
+     "result": "won",
+     "scored": false,
+     "profit": null
     },
     {
      "cat": "longshot",
@@ -10089,7 +10107,10 @@
      "ev": 72.8,
      "why": "3 RZ tgt (1 inside 5) · 1 TD vs 0.9 xTD · team 24.8 pts · KC allows 8 TE TD in 14 (11th-most)",
      "takenAt": "2026-12-27T08:21:24.505Z",
-     "oddsAt": "2026-12-27T08:21:24.464Z"
+     "oddsAt": "2026-12-27T08:21:24.464Z",
+     "result": "lost",
+     "scored": false,
+     "profit": -100
     },
     {
      "cat": "longshot",
@@ -10378,5 +10399,5 @@
   }
  },
  "updated": "2026-12-27T08:21:24.505Z",
- "graded": "2026-12-28T00:26:40.500Z"
+ "graded": "2026-12-28T10:38:47.663Z"
 }
