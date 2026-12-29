@@ -9643,7 +9643,10 @@
      "openPrice": 160,
      "openBook": "BetMGM",
      "openMarketProb": 0.3961,
-     "openOddsAt": "2026-12-24T15:21:11.854Z"
+     "openOddsAt": "2026-12-24T15:21:11.854Z",
+     "result": "won",
+     "scored": true,
+     "profit": 165
     },
     {
      "cat": "likely",
@@ -9786,7 +9789,10 @@
      "openPrice": 160,
      "openBook": "BetMGM",
      "openMarketProb": 0.3961,
-     "openOddsAt": "2026-12-24T15:21:11.854Z"
+     "openOddsAt": "2026-12-24T15:21:11.854Z",
+     "result": "won",
+     "scored": true,
+     "profit": 165
     },
     {
      "cat": "value",
@@ -9971,7 +9977,10 @@
      "openPrice": 135,
      "openBook": "BetRivers",
      "openMarketProb": 0.4881,
-     "openOddsAt": "2026-12-24T15:21:11.854Z"
+     "openOddsAt": "2026-12-24T15:21:11.854Z",
+     "result": "won",
+     "scored": false,
+     "profit": null
     },
     {
      "cat": "fade",
@@ -10134,7 +10143,10 @@
      "openPrice": 1900,
      "openBook": "BetMGM",
      "openMarketProb": 0.0563,
-     "openOddsAt": "2026-12-24T15:21:11.854Z"
+     "openOddsAt": "2026-12-24T15:21:11.854Z",
+     "result": "lost",
+     "scored": false,
+     "profit": -100
     },
     {
      "cat": "longshot",
@@ -10316,7 +10328,10 @@
      "openPrice": 1500,
      "openBook": "FanDuel",
      "openMarketProb": 0.0484,
-     "openOddsAt": "2026-12-24T15:21:11.854Z"
+     "openOddsAt": "2026-12-24T15:21:11.854Z",
+     "result": "lost",
+     "scored": false,
+     "profit": -100
     },
     {
      "cat": "first",
@@ -10399,5 +10414,5 @@
   }
  },
  "updated": "2026-12-27T08:21:24.505Z",
- "graded": "2026-12-28T10:38:47.663Z"
+ "graded": "2026-12-29T17:38:42.028Z"
 }
