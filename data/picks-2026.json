@@ -10538,7 +10538,10 @@
      "ev": 24.3,
      "why": "12 RZ tgt (3 inside 5) · 7 TD vs 3.9 xTD · team 31.5 pts · BAL allows 9 TE TD in 15 (6th-most)",
      "takenAt": "2026-12-31T15:21:08.196Z",
-     "oddsAt": "2026-12-31T15:21:08.152Z"
+     "oddsAt": "2026-12-31T15:21:08.152Z",
+     "result": "lost",
+     "scored": false,
+     "profit": -100
     },
     {
      "cat": "value",
@@ -10628,7 +10631,10 @@
      "ev": -16.9,
      "why": "9 RZ tgt (3 inside 5) · 1 TD vs 3.5 xTD · team 20.0 pts · CIN allows 5 TE TD in 15 (22nd-most)",
      "takenAt": "2026-12-31T15:21:08.196Z",
-     "oddsAt": "2026-12-31T15:21:08.152Z"
+     "oddsAt": "2026-12-31T15:21:08.152Z",
+     "result": "lost",
+     "scored": false,
+     "profit": -100
     },
     {
      "cat": "due",
@@ -10814,7 +10820,10 @@
      "ev": 31.2,
      "why": "4 RZ tgt (2 inside 5) · 3 TD vs 1.7 xTD · team 20.0 pts · CIN allows 5 TE TD in 15 (22nd-most)",
      "takenAt": "2026-12-31T15:21:08.196Z",
-     "oddsAt": "2026-12-31T15:21:08.152Z"
+     "oddsAt": "2026-12-31T15:21:08.152Z",
+     "result": "lost",
+     "scored": false,
+     "profit": -100
     },
     {
      "cat": "longshot",
@@ -10914,7 +10923,10 @@
      "ev": 3.3,
      "why": "6 RZ tgt (1 inside 5) · 1 TD vs 1.5 xTD · team 31.5 pts · BAL allows 9 TE TD in 15 (6th-most)",
      "takenAt": "2026-12-31T15:21:08.196Z",
-     "oddsAt": "2026-12-31T15:21:08.152Z"
+     "oddsAt": "2026-12-31T15:21:08.152Z",
+     "result": "lost",
+     "scored": false,
+     "profit": -100
     },
     {
      "cat": "first",
@@ -11014,11 +11026,14 @@
      "ev": 13,
      "why": "12 RZ tgt (3 inside 5) · 7 TD vs 3.9 xTD · team 31.5 pts · BAL allows 9 TE TD in 15 (6th-most)",
      "takenAt": "2026-12-31T15:21:08.196Z",
-     "oddsAt": "2026-12-31T15:21:08.152Z"
+     "oddsAt": "2026-12-31T15:21:08.152Z",
+     "result": "lost",
+     "scored": false,
+     "profit": -100
     }
    ]
   }
  },
  "updated": "2026-12-31T15:21:08.196Z",
- "graded": "2026-12-29T17:38:42.028Z"
+ "graded": "2027-01-01T14:13:08.621Z"
 }
